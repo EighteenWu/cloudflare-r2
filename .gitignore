@@ -1,0 +1,9 @@
+.dev.vars
+.env
+.wrangler/
+node_modules/
+dist/
+npm-debug.log*
+wrangler-dev*.log
+.playwright-mcp/
+*.png

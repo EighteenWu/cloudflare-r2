@@ -1,0 +1,20 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "r2-file-share",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-05-03",
+	"workers_dev": true,
+	"preview_urls": false,
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"MAX_UPLOAD_BYTES": "104857600"
+	},
+	"r2_buckets": [
+		{
+			"binding": "FILES",
+			"bucket_name": "r2-file-share-files"
+		}
+	]
+}
