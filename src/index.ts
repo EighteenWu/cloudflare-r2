@@ -77,7 +77,11 @@ export default {
 async function listFiles(request: Request, env: Env, isPublic: boolean): Promise<Response> {
   const url = new URL(request.url);
   const cursor = url.searchParams.get("cursor") || undefined;
-  const listed = await env.FILES.list({ cursor, limit: 100 });
+  const listed = await env.FILES.list({
+    cursor,
+    limit: 100,
+    include: ["customMetadata"]
+  } as R2ListOptions);
   const files: FileRecord[] = listed.objects
     .sort((left, right) => right.uploaded.getTime() - left.uploaded.getTime())
     .filter((object) => !isPublic || object.customMetadata?.hidden !== "1")
