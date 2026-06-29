@@ -7,3 +7,4 @@ npm-debug.log*
 wrangler-dev*.log
 .playwright-mcp/
 *.png
+.ace-tool/

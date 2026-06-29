@@ -9,7 +9,8 @@
 		"enabled": true
 	},
 	"vars": {
-		"MAX_UPLOAD_BYTES": "104857600"
+		"MAX_UPLOAD_BYTES": "104857600",
+		"PUBLIC_DOWNLOAD_BASE_URL": "https://xyzw.echocode.pro"
 	},
 	"r2_buckets": [
 		{
