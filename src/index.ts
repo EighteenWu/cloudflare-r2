@@ -1946,7 +1946,7 @@ const PUBLIC_INDEX_HTML = `<!doctype html>
         </details>
         <details class="faq-item">
           <summary>会影响已有 R2 文件直链吗？</summary>
-          <p>不会。下载仍走 /files/{key}，列表仍走 /api/public/files，后台上传仍写入同一个 R2 bucket。管理员可以把某些文件标记为"从首页隐藏"，隐藏后首页列表不再展示，但直链 /files/{key} 仍可正常下载。</p>
+          <p>不会。下载仍走 /files/{key}，列表仍走 /api/public/files，后台上传仍写入同一个 R2 bucket。</p>
         </details>
         <details class="faq-item">
           <summary>赞助版没有上传时会怎样？</summary>
